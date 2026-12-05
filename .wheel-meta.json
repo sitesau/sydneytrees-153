@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1095,
+  "structure": "umbrella",
+  "slug": "sydneytrees-153",
+  "project": "tree-services-sydney-faq-10086da68960198282168941b8e350d8e35f12",
+  "parent_t1_ref": "sydneytrees-012",
+  "node_role": "buffer",
+  "money_target": "sydneytrees.net.au",
+  "primary_kw": "tree services sydney faq",
+  "intended_url": "https://sites-e470-2.web.app/tree-services-sydney-faq-10086da68960198282168941b8e350d8e35f12/",
+  "tier": "T2",
+  "writeback_nonce": "7e543712d3aafab2",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/tree-services-sydney-012/",
+      "anchor": "Tree Services Sydney: A Practical Owner Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
